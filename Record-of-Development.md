@@ -1,0 +1,4 @@
+- Difference between Texture2D Load and Sample
+  - [Texture2D Load](https://docs.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl-to-load)
+  - [Texture2D Sample](https://docs.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl-to-sample)
+  -  different coordinate system.
